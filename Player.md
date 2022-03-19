@@ -11,7 +11,7 @@ The `createCursorKeys()` returns an object that handle simple controls. And thes
 
 ![Inputs](https://res.cloudinary.com/domq50ciy/image/upload/v1647702888/Dino%20Chrome%20Project/Inputs_un1kkx.gif)
 
-Currently, the shift has no functionality assigned to it.
+Currently, the shift key has no functionality assigned to it.
 # Dynamic Collision
 
 # Finite State Machine
