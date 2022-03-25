@@ -71,7 +71,7 @@ update () {
 }
 ```
 
-The `isFloor()` returns true if the player is touching the ground. We need this functionality to prevent the player's y coordinate from infinitely subtracting and to only allow jumping if and only if the player in on the ground. 
+The `isFloor()` returns true if the player is touching the ground. We need this functionality to prevent the player's y coordinate from infinitely subtracting and to only allow jumping if and only if the player is on the ground. 
 # Dynamic Collision
 A balanced hitbox is extremely important. Because, if a hitbox is too precise, it could frustrate the user. And if its too forgiven, then it will bore the user. Therefore, to balance the hitbox. We will implement a dynamic hitbox, where the collision box changes depending on the player's state. The default state of the player is run state. When the player crouches it enters the crouch state lowering the vertical hitbox. And the jump decreases the collision box from all faces of the rectangle.
 
