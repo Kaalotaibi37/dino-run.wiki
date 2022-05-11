@@ -52,8 +52,6 @@ update () {
 ```
 The `setVelocityX(200)` and `setVelocityX(-200)` moves the player right and left respectively. And `setVelocity(0)` so the player stops when there are no inputs.
 
-![] <<<<< Insert gifs of player movement. <<<<<
-
 To explain how it works, first let us see the game coordinate:
 
 ![Game Coordinate](https://res.cloudinary.com/domq50ciy/image/upload/v1647754081/Dino%20Chrome%20Project/Game_coordinate_uqtcya.png)
@@ -80,19 +78,6 @@ A balanced hitbox is extremely important. Because, if a hitbox is too precise, i
 ![Jump hitbox](https://res.cloudinary.com/domq50ciy/image/upload/c_scale,w_176/v1648209811/Dino%20Chrome%20Project/dino_hitbox_jump_rvc2wv.gif)
 # Finite State Machine
 The finite state machine or finite automaton. It is an abstract machine that contains a number of states and can only be at exactly one state at any given time. And the user's input dictates the transition between states. In our project, the player has exactly 4 number of states. And these are run, crouch, jump and death.
-```mermaid
-stateDiagram-v2
-  [*] --> Run
-  
-  Run --> Crouch : down key
-  Run --> Jump : up key
-  Run --> Death : health = 0
-  
-  Crouch --> Run : let go of down key
-  Crouch --> Death : health = 0
-  
-  Jump --> Run : touch ground
-  Jump --> Death : health = 0
-```
+![State machine](https://res.cloudinary.com/domq50ciy/image/upload/v1652303874/Dino%20Chrome%20Project/Inkdrop_ZC1VhTx3tB_bzkoin.png)
 
 [Phaser]: <https://phaser.io/>
