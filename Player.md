@@ -1,5 +1,5 @@
 # Overview
-In this section, we will go over the character creation and player's input. Then, its implementation of dynamic collision. And lastly, the Finite State Machine.
+In this section, we will go over the character creation and the player's input. Then, its implementation of dynamic collision. lastly, the Finite State Machine.
 # Character Creation
 Creating an entity in [Phaser] can be done by using the Phaser's GameObjectFactory to create a character sprite. And it must be called in the `create(data)` function. 
 ```JavaScript
@@ -52,11 +52,11 @@ update () {
 ```
 The `setVelocityX(200)` and `setVelocityX(-200)` moves the player right and left respectively. And `setVelocity(0)` so the player stops when there are no inputs.
 
-To explain how it works, first let us see the game coordinate:
+To explain how it works first, let us see the game coordinate:
 
 ![Game Coordinate](https://res.cloudinary.com/domq50ciy/image/upload/v1647754081/Dino%20Chrome%20Project/Game_coordinate_uqtcya.png)
 
-Most 2D game's coordinate starts at (0, 0) at the upper left corner of the screen. Therefore, we add to move to the right and subtract to move to the left. Since `update ()` gets called at every game step. We add or subtract at every step of the game to simulate movement. And similarly, to jump we subtract the y coordinate.
+Most 2D games' coordinate starts at (0, 0) at the upper left corner of the screen. Therefore, we add to move to the right and subtract to move to the left. Since `update ()` gets called at every game step. We add or subtract at every step of the game to simulate movement. And similarly, to jump we subtract the y coordinate.
 ```JavaScript
 /** In player class */
 
@@ -71,7 +71,7 @@ update () {
 
 The `isFloor()` returns true if the player is touching the ground. We need this functionality to prevent the player's y coordinate from infinitely subtracting and to only allow jumping if and only if the player is on the ground. 
 # Dynamic Collision
-A balanced hitbox is extremely important. Because, if a hitbox is too precise, it could frustrate the user. And if its too forgiven, then it will bore the user. Therefore, to balance the hitbox. We will implement a dynamic hitbox, where the collision box changes depending on the player's state. The default state of the player is run state. When the player crouches it enters the crouch state lowering the vertical hitbox. And the jump decreases the collision box from all faces of the rectangle.
+A balanced hitbox is extremely important. Because, if a hitbox is too precise, it could frustrate the user. And if it's too forgiven, then it will bore the user. Therefore, to balance the hitbox. We will implement a dynamic hitbox, where the collision box changes depending on the player's state. The default state of the player is run state. When the player crouches it enters the crouch state lowering the vertical hitbox. And the jump decreases the collision box from all faces of the rectangle.
 
 ![Run hitbox](https://res.cloudinary.com/domq50ciy/image/upload/c_scale,w_176/v1648209812/Dino%20Chrome%20Project/dino_hitbox_run_gowmok.gif)
 ![Crouch hitbox](https://res.cloudinary.com/domq50ciy/image/upload/c_scale,w_176/v1648209811/Dino%20Chrome%20Project/dino_hitbox_crouch_i6owpj.gif)
