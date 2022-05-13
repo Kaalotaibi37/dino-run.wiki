@@ -54,7 +54,7 @@ Adding the framework to the project is done by simply embedding a script into th
 </body>
 ```
 # Flow Chart
-
+The following detailed flow chart represents the flow of the game.
 ![flowchart](https://user-images.githubusercontent.com/47063037/168348177-620fa9dd-b3e7-4ebd-8913-fce0d31a663f.jpg)
 
 [Phaser]: <https://phaser.io/>
