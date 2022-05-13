@@ -53,4 +53,8 @@ Adding the framework to the project is done by simply embedding a script into th
   <section id="content"><h1>Footer</h1></section>
 </body>
 ```
+# Flow Chart
+
+![flowchart](https://user-images.githubusercontent.com/47063037/168348177-620fa9dd-b3e7-4ebd-8913-fce0d31a663f.jpg)
+
 [Phaser]: <https://phaser.io/>
